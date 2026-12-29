@@ -1,0 +1,349 @@
+{
+ "house": {
+  "ask": "Which house would you most like to stay in?",
+  "embed": {
+   "rome": "21003756",
+   "salzburg": "43365234",
+   "dolomites": "1402007971205960666",
+   "parkcity": "1006612548097962631",
+   "jackson": "46513694",
+   "whitefish": "1619815388515456010",
+   "canmore": "1598344888283415731",
+   "reykjavik": "9996054",
+   "santafe": "46714991",
+   "sandiego": "840637606444024898",
+   "sanjuan": "602037471097073417",
+   "cascais": "29212767",
+   "sitges": "1499136743861464874",
+   "marbella": "1198576911046587194"
+  },
+  "note": {
+   "jackson": "First of two places in town"
+  }
+ },
+ "act": {
+  "ask": "Which would you most like to do?",
+  "items": {
+   "rome": [
+    "Bikes on the Appian Way",
+    "https://www.turismoroma.it/en/hospitality/appian-way-bike-rental-tours"
+   ],
+   "salzburg": [
+    "Skiing at Obertauern",
+    "https://www.obertauern.com/en"
+   ],
+   "dolomites": [
+    "Skiing at Lagazuoi",
+    "https://lagazuoi.it/"
+   ],
+   "scotland": [
+    "Falconry at the castle",
+    "https://www.celticcastles.com/castles/thirlestane-castle/"
+   ],
+   "parkcity": [
+    "Skiing from town",
+    "https://www.parkcitymountain.com/"
+   ],
+   "jackson": [
+    "Jackson Hole Mountain Resort",
+    "https://www.jacksonhole.com/"
+   ],
+   "whitefish": [
+    "Whitefish Mountain Resort",
+    "https://skiwhitefish.com/"
+   ],
+   "canmore": [
+    "Skiing at Banff Sunshine",
+    "https://www.skibanff.com/"
+   ],
+   "reykjavik": [
+    "Northern lights",
+    "https://en.vedur.is/weather/forecasts/aurora/"
+   ],
+   "santafe": [
+    "Ski Santa Fe",
+    "https://skisantafe.com/"
+   ],
+   "sandiego": [
+    "Paragliding at Torrey Pines",
+    "https://flytorrey.com/"
+   ],
+   "sanjuan": [
+    "El Yunque rainforest",
+    "https://en.wikipedia.org/wiki/El_Yunque_National_Forest"
+   ],
+   "cascais": [
+    "Surfing at Guincho",
+    "https://en.wikipedia.org/wiki/Praia_do_Guincho"
+   ],
+   "sitges": [
+    "Montserrat",
+    "https://tickets.montserratvisita.com/en"
+   ],
+   "marbella": [
+    "The Rock of Gibraltar",
+    "https://naturereserve.gi/tickets/"
+   ]
+  }
+ },
+ "town": {
+  "ask": "Which town would you most like to walk around?",
+  "items": {
+   "rome": [
+    "Campo de' Fiori",
+    "https://en.wikipedia.org/wiki/Campo_de%27_Fiori"
+   ],
+   "salzburg": [
+    "Getreidegasse, old town",
+    "https://en.wikipedia.org/wiki/Getreidegasse"
+   ],
+   "dolomites": [
+    "Borca di Cadore",
+    "https://en.wikipedia.org/wiki/Borca_di_Cadore"
+   ],
+   "scotland": [
+    "Edinburgh's Royal Mile",
+    "https://en.wikipedia.org/wiki/Royal_Mile"
+   ],
+   "parkcity": [
+    "Main Street",
+    "https://www.visitparkcity.com/things-to-do/"
+   ],
+   "jackson": [
+    "Town Square",
+    "https://visitjacksonhole.com/plan/places"
+   ],
+   "whitefish": [
+    "Downtown Whitefish",
+    "https://explorewhitefish.com/"
+   ],
+   "canmore": [
+    "Canmore",
+    "https://www.explorecanmore.ca/"
+   ],
+   "reykjavik": [
+    "Central Reykjavik",
+    "https://visitreykjavik.is/"
+   ],
+   "santafe": [
+    "By the Plaza",
+    "https://www.santafe.org/"
+   ],
+   "sandiego": [
+    "Mission Beach",
+    "https://en.wikipedia.org/wiki/Mission_Beach,_San_Diego"
+   ],
+   "sanjuan": [
+    "Ocean Park",
+    "https://en.wikipedia.org/wiki/Ocean_Park_(Santurce)"
+   ],
+   "cascais": [
+    "The old center",
+    "https://en.wikipedia.org/wiki/Cascais"
+   ],
+   "sitges": [
+    "Sitges Old Town",
+    "https://en.wikipedia.org/wiki/Sitges"
+   ],
+   "marbella": [
+    "Plaza de los Naranjos",
+    "https://en.wikipedia.org/wiki/Marbella"
+   ]
+  }
+ },
+ "food": {
+  "ask": "Which food would you most like to eat all week?",
+  "items": {
+   "rome": [
+    "Roman pasta",
+    "https://en.wikipedia.org/wiki/Cacio_e_pepe"
+   ],
+   "salzburg": [
+    "Salzburger Nockerl, a baked soufflé",
+    "https://en.wikipedia.org/wiki/Salzburger_Nockerl"
+   ],
+   "dolomites": [
+    "Casunziei, stuffed pasta",
+    "https://en.wikipedia.org/wiki/Casunziei"
+   ],
+   "scotland": [
+    "Cullen skink, smoked fish soup",
+    "https://en.wikipedia.org/wiki/Cullen_skink"
+   ],
+   "parkcity": [
+    "Main Street restaurants, High West shown",
+    "https://www.highwest.com/"
+   ],
+   "jackson": [
+    "Town Square restaurants, Cowboy Bar shown",
+    "https://www.milliondollarcowboybar.com/"
+   ],
+   "whitefish": [
+    "Montana huckleberries",
+    "https://en.wikipedia.org/wiki/Huckleberry"
+   ],
+   "canmore": [
+    "Poutine",
+    "https://en.wikipedia.org/wiki/Poutine"
+   ],
+   "reykjavik": [
+    "Skyr, lamb and fish",
+    "https://en.wikipedia.org/wiki/Icelandic_cuisine"
+   ],
+   "santafe": [
+    "Red and green chile",
+    "https://en.wikipedia.org/wiki/New_Mexican_cuisine"
+   ],
+   "sandiego": [
+    "Tacos",
+    "https://en.wikipedia.org/wiki/Taco"
+   ],
+   "sanjuan": [
+    "Mofongo, mashed fried plantain",
+    "https://en.wikipedia.org/wiki/Mofongo"
+   ],
+   "cascais": [
+    "Pastéis de nata",
+    "https://en.wikipedia.org/wiki/Pastel_de_nata"
+   ],
+   "sitges": [
+    "Paella and rice dishes",
+    "https://en.wikipedia.org/wiki/Paella"
+   ],
+   "marbella": [
+    "Gazpacho and tapas",
+    "https://en.wikipedia.org/wiki/Gazpacho"
+   ]
+  }
+ },
+ "cult": {
+  "ask": "Which would you most like to see?",
+  "items": {
+   "rome": [
+    "The Sistine Chapel",
+    "https://www.museivaticani.va/content/museivaticani/en.html"
+   ],
+   "salzburg": [
+    "Hohensalzburg Fortress",
+    "https://www.salzburg.info/en/sights/top10/hohensalzburg-fortress"
+   ],
+   "dolomites": [
+    "Cinque Torri, a World War I site",
+    "https://en.wikipedia.org/wiki/Cinque_Torri"
+   ],
+   "scotland": [
+    "Edinburgh Castle",
+    "https://www.edinburghcastle.scot/"
+   ],
+   "parkcity": [
+    "Utah Olympic Park",
+    "https://utaholympiclegacy.org/"
+   ],
+   "jackson": [
+    "National Museum of Wildlife Art",
+    "https://www.wildlifeart.org/visit/plan"
+   ],
+   "whitefish": [
+    "The old train depot",
+    "https://en.wikipedia.org/wiki/Whitefish_station"
+   ],
+   "canmore": [
+    "Whyte Museum, Banff",
+    "https://whyte.org/visit"
+   ],
+   "reykjavik": [
+    "National Museum of Iceland",
+    "https://www.thjodminjasafn.is/english"
+   ],
+   "santafe": [
+    "Loretto Chapel",
+    "https://www.lorettochapel.com/"
+   ],
+   "sandiego": [
+    "USS Midway",
+    "https://www.midway.org/"
+   ],
+   "sanjuan": [
+    "The forts of Old San Juan",
+    "https://www.nps.gov/saju/index.htm"
+   ],
+   "cascais": [
+    "Pena Palace, Sintra",
+    "https://www.parquesdesintra.pt/en/parks-monuments/park-and-national-palace-of-pena/"
+   ],
+   "sitges": [
+    "Sagrada Família, Barcelona",
+    "https://sagradafamilia.org/en/tickets-individuals"
+   ],
+   "marbella": [
+    "The Alhambra, Granada",
+    "https://www.alhambra-patronato.es/en/visit/opening-hours-and-prices"
+   ]
+  }
+ },
+ "kids": {
+  "ask": "Which would the kids like most?",
+  "items": {
+   "rome": [
+    "The zoo in Villa Borghese",
+    "https://www.bioparco.it/en/"
+   ],
+   "salzburg": [
+    "Salzburg Zoo",
+    "https://www.salzburg.info/en/sights/top10/zoo-salzburg"
+   ],
+   "dolomites": [
+    "Lake Misurina",
+    "https://en.wikipedia.org/wiki/Lake_Misurina"
+   ],
+   "scotland": [
+    "Camera Obscura",
+    "https://www.camera-obscura.co.uk/"
+   ],
+   "parkcity": [
+    "Tubing and the warm crater, Midway",
+    "https://homesteadmidwayutah.com/adventures/crater/"
+   ],
+   "jackson": [
+    "Sleigh ride to the elk",
+    "https://nersleighrides.com/rates-and-location"
+   ],
+   "whitefish": [
+    "Sleigh ride",
+    "https://thebarw.com/public-rides/sleigh-rides"
+   ],
+   "canmore": [
+    "Banff Upper Hot Springs",
+    "https://parks.canada.ca/pn-np/ab/banff"
+   ],
+   "reykjavik": [
+    "Whale watching",
+    "https://elding.is/"
+   ],
+   "santafe": [
+    "Meow Wolf",
+    "https://www.meowwolf.com/visit/santa-fe"
+   ],
+   "sandiego": [
+    "San Diego Zoo",
+    "https://zoo.sandiegozoo.org/"
+   ],
+   "sanjuan": [
+    "Isla Verde beach",
+    "https://en.wikipedia.org/wiki/Isla_Verde,_Puerto_Rico"
+   ],
+   "cascais": [
+    "Lisbon aquarium",
+    "https://tickets.oceanario.pt/en"
+   ],
+   "sitges": [
+    "Barcelona aquarium",
+    "https://www.aquariumbcn.com/en/"
+   ],
+   "marbella": [
+    "Animal park, Fuengirola",
+    "https://www.bioparcfuengirola.es/en/"
+   ]
+  }
+ }
+}
