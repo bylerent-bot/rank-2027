@@ -16,7 +16,8 @@
    "cascais": "29212767",
    "sitges": "1499136743861464874",
    "marbella": "1198576911046587194",
-   "banff": "1452965978844590141"
+   "banff": "1452965978844590141",
+   "kitzbuhel": "1269350537309202646"
   },
   "note": {
    "jackson": "First of two places in town"
@@ -88,6 +89,10 @@
    "banff": [
     "Skiing at Lake Louise",
     "https://www.skilouise.com/"
+   ],
+   "kitzbuhel": [
+    "Skiing the Hahnenkamm",
+    "https://www.kitzski.at/en/"
    ]
   }
  },
@@ -157,6 +162,10 @@
    "banff": [
     "Banff Avenue",
     "https://www.banfflakelouise.com/"
+   ],
+   "kitzbuhel": [
+    "Kitzbühel old town",
+    "https://www.kitzbuehel.com/en/"
    ]
   }
  },
@@ -226,6 +235,10 @@
    "banff": [
     "BeaverTails pastry",
     "https://beavertails.com/"
+   ],
+   "kitzbuhel": [
+    "Kaiserschmarrn, a shredded pancake",
+    "https://en.wikipedia.org/wiki/Kaiserschmarrn"
    ]
   }
  },
@@ -295,6 +308,10 @@
    "banff": [
     "Banff Springs Hotel, opened 1888",
     "https://www.banff-springs-hotel.com/"
+   ],
+   "kitzbuhel": [
+    "Day trip to Salzburg",
+    "https://www.festung-hohensalzburg.at/en/"
    ]
   }
  },
@@ -364,6 +381,10 @@
    "banff": [
     "Skating on Lake Louise",
     "https://www.banfflakelouise.com/experiences/ice-skating-lake-louise"
+   ],
+   "kitzbuhel": [
+    "Horse-drawn sleigh ride",
+    "https://kitzbueheler-alpen.com/en/hosa/news/events/horse-drawn-sleigh-ride.html"
    ]
   }
  }
