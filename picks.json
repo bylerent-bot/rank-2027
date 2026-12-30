@@ -15,7 +15,8 @@
    "sanjuan": "602037471097073417",
    "cascais": "29212767",
    "sitges": "1499136743861464874",
-   "marbella": "1198576911046587194"
+   "marbella": "1198576911046587194",
+   "banff": "1452965978844590141"
   },
   "note": {
    "jackson": "First of two places in town"
@@ -83,6 +84,10 @@
    "marbella": [
     "The Rock of Gibraltar",
     "https://naturereserve.gi/tickets/"
+   ],
+   "banff": [
+    "Skiing at Lake Louise",
+    "https://www.skilouise.com/"
    ]
   }
  },
@@ -148,6 +153,10 @@
    "marbella": [
     "Plaza de los Naranjos",
     "https://en.wikipedia.org/wiki/Marbella"
+   ],
+   "banff": [
+    "Banff Avenue",
+    "https://www.banfflakelouise.com/"
    ]
   }
  },
@@ -213,6 +222,10 @@
    "marbella": [
     "Gazpacho and tapas",
     "https://en.wikipedia.org/wiki/Gazpacho"
+   ],
+   "banff": [
+    "BeaverTails pastry",
+    "https://beavertails.com/"
    ]
   }
  },
@@ -278,6 +291,10 @@
    "marbella": [
     "The Alhambra, Granada",
     "https://www.alhambra-patronato.es/en/visit/opening-hours-and-prices"
+   ],
+   "banff": [
+    "Banff Springs Hotel, opened 1888",
+    "https://www.banff-springs-hotel.com/"
    ]
   }
  },
@@ -343,6 +360,10 @@
    "marbella": [
     "Animal park, Fuengirola",
     "https://www.bioparcfuengirola.es/en/"
+   ],
+   "banff": [
+    "Skating on Lake Louise",
+    "https://www.banfflakelouise.com/experiences/ice-skating-lake-louise"
    ]
   }
  }
