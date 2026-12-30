@@ -16,8 +16,7 @@
    "cascais": "29212767",
    "sitges": "1499136743861464874",
    "marbella": "1198576911046587194",
-   "banff": "1452965978844590141",
-   "chamonix": "738141596119605818"
+   "banff": "1452965978844590141"
   },
   "note": {
    "jackson": "First of two places in town"
@@ -89,10 +88,6 @@
    "banff": [
     "Skiing at Lake Louise",
     "https://www.skilouise.com/"
-   ],
-   "chamonix": [
-    "Skiing in Chamonix",
-    "https://en.chamonix.com/activities/winter-ski-and-lift-passes"
    ]
   }
  },
@@ -162,10 +157,6 @@
    "banff": [
     "Banff Avenue",
     "https://www.banfflakelouise.com/"
-   ],
-   "chamonix": [
-    "Chamonix town center",
-    "https://en.chamonix.com/"
    ]
   }
  },
@@ -235,10 +226,6 @@
    "banff": [
     "BeaverTails pastry",
     "https://beavertails.com/"
-   ],
-   "chamonix": [
-    "Fondue",
-    "https://en.wikipedia.org/wiki/Fondue"
    ]
   }
  },
@@ -308,10 +295,6 @@
    "banff": [
     "Banff Springs Hotel, opened 1888",
     "https://www.banff-springs-hotel.com/"
-   ],
-   "chamonix": [
-    "Mountain train to the Mer de Glace",
-    "https://montenversmerdeglace.montblancnaturalresort.com/en"
    ]
   }
  },
@@ -381,10 +364,6 @@
    "banff": [
     "Skating on Lake Louise",
     "https://www.banfflakelouise.com/experiences/ice-skating-lake-louise"
-   ],
-   "chamonix": [
-    "Kids' ski class",
-    "https://www.esfchamonix.com/enfants/cours-ski/"
    ]
   }
  }
